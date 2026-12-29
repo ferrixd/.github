@@ -19,7 +19,7 @@ TLS-first, federated over mutual TLS, extensible with sandboxed WASM plugins.
 |------------|------------|
 | [**ferrixd**](https://github.com/ferrixd/ferrixd) | The server: IRC daemon, S2S federation, web client and admin dashboard, WASM plugin host |
 | [**ferrixd-plugin-sdk**](https://github.com/ferrixd/ferrixd-plugin-sdk) | Plugin SDKs for ten WebAssembly languages, a mock host and a conformance suite |
-| [**ferrixd-plugins**](https://github.com/ferrixd/ferrixd-plugins) | Ready-made plugins: antiflood, linkguard, greeter, karma, seen, chanbot |
+| [**ferrixd-plugins**](https://github.com/ferrixd/ferrixd-plugins) | Ready-made plugins: antiflood, linkguard, greeter, karma, seen, chanbot, raidguard, faq, remind, poll |
 
 ## Get started
 
